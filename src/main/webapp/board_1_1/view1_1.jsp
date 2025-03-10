@@ -160,6 +160,8 @@
         <div class="notice-header">
             <div class="notice-title"><%=boardVO.getInd_title()%></div>
             <div class="notice-meta">
+                <div class="notice-user">회원ID : <%=boardVO.getUser_id()%> | </div>
+                &nbsp;
                 <div class="notice-date"><%=boardVO.getCrt_date()%></div>
             </div>
         </div>
@@ -167,7 +169,7 @@
         <div class="divider"></div>
 
         <div class="notice-content">
-            <%=boardVO.getInd_contents()%>
+            <%=boardVO.getInd_contents().replaceAll("(\r\n|\r|\n)","<br>")%>
         </div>
 
         <%
@@ -221,7 +223,7 @@
                 <div class="admin-reply-date"><%=replyVO.getCrt_time()%></div>
             </div>
             <div class="admin-reply-content">
-              <%=replyVO.getRpy_contents()%>
+              <%=replyVO.getRpy_contents().replaceAll("(\r\n|\r|\n)","<br>")%>
             </div>
         </div>
 
