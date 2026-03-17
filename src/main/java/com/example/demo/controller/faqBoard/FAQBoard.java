@@ -85,7 +85,7 @@ public class FAQBoard extends HttpServlet {
         // 카테고리 추가
         request.setAttribute("category", category);
 
-        request.getRequestDispatcher("/FAQ/").forward(request, response);
+        request.getRequestDispatcher("/FAQ/faqBoardView.jsp").forward(request, response);
     }
 
     protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
